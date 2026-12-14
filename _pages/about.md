@@ -7,15 +7,21 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Chijung (CJ) Park, a senior at Carnegie Mellon University, majoring in Statistics & Machine Learning. My research interests lie at the intersection of statistics and machine learning, particularly in developing scalable and reliable methods for predictive inference, with applications to scientific and engineering problems such as earthquake forecasting and materials design.
+Hi, I'm Chijung (CJ) Park, a senior at Carnegie Mellon University majoring in Statistics & Machine Learning. My research focuses on the reliability of learned approximations in statistical inference and decision-making, particularly under model misspecification and distribution shift. I am interested in amortized inference, uncertainty quantification, and optimization under uncertainty, with applications ranging from earthquake forecasting to engineering design.
 
-## Research
+## Publications and Manuscripts
+
+**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**  
+**C. Park**\*, A. Chandrasekhar\*, and A. Barati Farimani (2026)  
+*Journal submission planned*  
+[[arXiv]](https://arxiv.org/abs/2612.15802)
 
 **Distilling the E-Step for Fast Stochastic Declustering**  
-**C. Park**, W. Zhou, and S. Zhu  
-*Poster, INFORMS Workshop on Data Mining and Decision Analytics (DMDA), 2026* · Manuscript in preparation  
-[[Poster]](/files/Distilling-Estep-Poster-CJ-PARK.pdf)
+**C. Park**, W. Zhou, and S. Zhu (2026)  
+*Short version submitted to the 2027 ASA Statistical Computing & Graphics Student Paper Competition* · Extended version in preparation
 
-**Steel Alloy Agent: An AI Agent for Novel Steel Alloy Discovery**  
-**C. Park**, A. Chandrasekhar, and A. Barati Farimani  
-*Manuscript in preparation*
+**PAC: Uncertainty-Aware Steel Alloy Discovery Guided by Property, Availability, and Cost**  
+**C. Park**, A. Chandrasekhar, and A. Barati Farimani (2026)  
+*In preparation*
+
+<small>\* Equal contribution.</small>
